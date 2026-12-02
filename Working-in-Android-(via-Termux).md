@@ -1,1 +1,1 @@
-<img width="1200" alt="Screenshot_20261201_115913_Firefox Nightly" src="https://github.com/user-attachments/assets/13928ddd-24f4-49ca-bc1b-7eb873d65990" />
+<img width="1200" alt="Screenshot_20261202_060817_Firefox Nightly" src="https://github.com/user-attachments/assets/70697051-0411-489a-8c2e-58ee8388fa9c" />
